@@ -31,6 +31,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [Transport](#transport)
 - [Hosting and developer tools](#hosting-and-developer-tools)
 - [Culture and lifestyle](#culture-and-lifestyle)
+- [Wanted servers](#wanted-servers)
 - [Related lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -44,6 +45,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [atb-mcp](https://github.com/ArturLys/atb-mcp) 🏠 - ATB Market search, unit-price comparison, promos, cart and pickup slots.
 - [silpo-mcp](https://github.com/imunproductive/silpo-mcp) 🏠 - Community silpo.ua server, predates the official one.
 - [rozetka-mcp](https://github.com/joshua-light/rozetka-mcp) 🏠 - Read-only Rozetka catalog search.
+- [autoria-mcp](https://github.com/yevhen-kalyna/autoria-mcp) 🏠 - AUTO.RIA used-car marketplace: search, listing lookup, average prices. Needs an API key.
 
 ## Banking, payments and finance
 
@@ -136,6 +138,19 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 
 - [mcp-ukrainian-calendar](https://github.com/ChuprinaDaria/mcp-ukrainian-calendar) 🏠 - Ukrainian pagan folk calendar: holidays, deities, folk wisdom, birth charms.
 - [ua-food-mcp](https://github.com/SaychukAndriy/ua-food-mcp) 🏠 - Ukrainian food and nutrition database (548 foods) with a meal calculator.
+
+## Wanted servers
+
+Services that had no public MCP server on GitHub or in the [official MCP Registry](https://registry.modelcontextprotocol.io) as of December 2026. Built one? Open a pull request. Each has an [issue](https://github.com/eugene-kyrychenko/awesome-mcp-ukraine/issues) for discussion.
+
+- Air raid alerts
+- Power outage schedules (DTEK, Yasno)
+- Ukrzaliznytsia: train schedules and tickets
+- PrivatBank and Privat24
+- Diia
+- OLX
+- Work.ua and robota.ua
+- Helsi and Tabletki.ua: doctors and medicines
 
 ## Related lists
 
