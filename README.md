@@ -4,7 +4,7 @@
 
 Ukrainian banks, shops, registries and courts now have MCP servers, but the big global lists carry almost none of them. This list collects them in one place, so Claude, ChatGPT, Cursor and other MCP clients can work with Ukraine.
 
-Українською: каталог MCP-серверів для українських сервісів, держданих і мови. Додавайте свої через pull request.
+English | [Українська](README.uk.md)
 
 **Legend**
 
@@ -146,7 +146,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 
 ## Contributing
 
-Open a pull request that adds one line to the right section:
+Open a pull request that adds one line to the right section of both `README.md` and `README.uk.md`:
 
 ```
 - [Name](link) 🏢 ☁️ - What it does, in one sentence. Endpoint `https://...` for remote servers.
