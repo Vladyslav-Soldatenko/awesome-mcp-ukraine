@@ -78,6 +78,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 ## Jobs and career
 
 - [zapit](https://zapit.work/agents) 🏢 ☁️ - Ukrainian IT job market (30,000+ active vacancies): search vacancies, salaries by stack and level, what to learn next. One tool, `ask_zapit`, OAuth. Endpoint `https://zapit.work/mcp`.
+- [Djinni](https://djinni.co/my/integrations/ai/) 🏢 ☁️ - Djinni for the signed-in candidate: vacancy search and matching to your profile, applications with a cover letter and a CV tailored to the vacancy, replies to recruiters, profile and job-alert edits, salary stats. Applications, replies and profile changes wait for your confirmation. OAuth. Endpoint `https://djinni.co/mcp`.
 - [djinni-mcp-dev](https://github.com/Kiri7z/djinni-mcp-dev) 🏠 - Djinni job discovery, matching against your candidate profile, application drafts.
 
 ## Public procurement
