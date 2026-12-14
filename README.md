@@ -56,6 +56,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [wayforpay-mcp](https://github.com/rmarinsky/wayforpay-mcp) 🏠 - WayForPay: transactions, invoices, refunds, recurring payments.
 - [nbu-mcp-server](https://github.com/narkov/nbu-mcp-server) 🏠 - National Bank of Ukraine API: exchange rates, banking statistics, macro indicators (38 tools).
 - [mcp-nbu-ua](https://github.com/pipeworx-io/mcp-nbu-ua) ☁️ - Keyless NBU public statistics.
+- [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) 🏠 ☁️ - Official NBU hryvnia rates with the NBU's own rate date, alongside other central banks for comparison; the latest table needs no key. Endpoint `https://allratestoday.com/api/mcp`.
 - [mfoxa-mcp](https://github.com/alexandrrzk-ctrl/mfoxa-mcp) 🏢 ☁️ - Read-only catalog of Ukraine's licensed microfinance organisations. Endpoint `https://mfoxa.com.ua/api/mcp`.
 
 ## Delivery, e-commerce and cash registers
