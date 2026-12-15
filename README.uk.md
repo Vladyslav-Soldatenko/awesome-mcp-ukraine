@@ -56,6 +56,7 @@
 - [wayforpay-mcp](https://github.com/rmarinsky/wayforpay-mcp) 🏠 - WayForPay: транзакції, рахунки, повернення, регулярні платежі.
 - [nbu-mcp-server](https://github.com/narkov/nbu-mcp-server) 🏠 - API Національного банку: курси валют, банківська статистика, макропоказники (38 інструментів).
 - [mcp-nbu-ua](https://github.com/pipeworx-io/mcp-nbu-ua) ☁️ - Публічна статистика НБУ без ключа.
+- [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) 🏠 ☁️ - Офіційні курси гривні НБУ з датою встановлення курсу, поряд з іншими центробанками для порівняння; остання таблиця доступна без ключа. Адреса `https://allratestoday.com/api/mcp`.
 - [mfoxa-mcp](https://github.com/alexandrrzk-ctrl/mfoxa-mcp) 🏢 ☁️ - Каталог ліцензованих мікрофінансових організацій України, лише читання. Адреса `https://mfoxa.com.ua/api/mcp`.
 
 ## Доставка, e-commerce і каси
