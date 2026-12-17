@@ -58,6 +58,7 @@
 - [mcp-nbu-ua](https://github.com/pipeworx-io/mcp-nbu-ua) ☁️ - Публічна статистика НБУ без ключа.
 - [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) 🏠 ☁️ - Офіційні курси гривні НБУ з датою встановлення курсу, поряд з іншими центробанками для порівняння; остання таблиця доступна без ключа. Адреса `https://allratestoday.com/api/mcp`.
 - [mfoxa-mcp](https://github.com/alexandrrzk-ctrl/mfoxa-mcp) 🏢 ☁️ - Каталог ліцензованих мікрофінансових організацій України, лише читання. Адреса `https://mfoxa.com.ua/api/mcp`.
+- [podatky-ua-mcp](https://github.com/kraiwen23/podatky-ua-mcp) 🏢 ☁️ - Калькулятори Податки UA: єдиний податок, військовий збір і ЄСВ для ФОП 1–3 груп, зарплата брутто ↔ на руки, мінімальна зарплата та інші показники 2025–2027; без ключа. Адреса `https://podatky-mcp.kraiw.workers.dev/mcp`.
 
 ## Доставка, e-commerce і каси
 
