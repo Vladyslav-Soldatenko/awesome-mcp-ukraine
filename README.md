@@ -58,6 +58,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [mcp-nbu-ua](https://github.com/pipeworx-io/mcp-nbu-ua) ☁️ - Keyless NBU public statistics.
 - [central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) 🏠 ☁️ - Official NBU hryvnia rates with the NBU's own rate date, alongside other central banks for comparison; the latest table needs no key. Endpoint `https://allratestoday.com/api/mcp`.
 - [mfoxa-mcp](https://github.com/alexandrrzk-ctrl/mfoxa-mcp) 🏢 ☁️ - Read-only catalog of Ukraine's licensed microfinance organisations. Endpoint `https://mfoxa.com.ua/api/mcp`.
+- [podatky-ua-mcp](https://github.com/kraiwen23/podatky-ua-mcp) 🏢 ☁️ - Podatky UA tax calculators: FOP single tax, military levy and ESV for groups 1–3, salary gross ↔ net, minimum wage and other 2025–2027 indicators; no key. Endpoint `https://podatky-mcp.kraiw.workers.dev/mcp`.
 
 ## Delivery, e-commerce and cash registers
 
