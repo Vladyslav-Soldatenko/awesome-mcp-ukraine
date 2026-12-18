@@ -29,6 +29,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [Education](#education)
 - [Ukrainian language and speech](#ukrainian-language-and-speech)
 - [Transport](#transport)
+- [Alerts and power outages](#alerts-and-power-outages)
 - [Hosting and developer tools](#hosting-and-developer-tools)
 - [Culture and lifestyle](#culture-and-lifestyle)
 - [Wanted servers](#wanted-servers)
@@ -46,6 +47,8 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [silpo-mcp](https://github.com/imunproductive/silpo-mcp) 🏠 - Community silpo.ua server, predates the official one.
 - [rozetka-mcp](https://github.com/joshua-light/rozetka-mcp) 🏠 - Read-only Rozetka catalog search.
 - [autoria-mcp](https://github.com/yevhen-kalyna/autoria-mcp) 🏠 - AUTO.RIA used-car marketplace: search, listing lookup, average prices. Needs an API key.
+- [olx-mcp (l-margiela)](https://github.com/l-margiela/olx-mcp) 🏠 - OLX listing search and listing details with seller info, for olx.ua and four other OLX countries.
+- [OLX-MCP (Harsh-2002)](https://github.com/Harsh-2002/OLX-MCP) 🏠 - OLX search, listing details and photos for Ukraine and eight other countries, shipped as a Docker image. No account or key.
 
 ## Banking, payments and finance
 
@@ -53,6 +56,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 - [monobank-mcp](https://github.com/serhiizghama/monobank-mcp) 🏠 - monobank Open API including webhooks and the Corporate API.
 - [monobank-mcp-server (narkov)](https://github.com/narkov/monobank-mcp-server) 🏠 - 46 tools across Personal, Acquiring (Plata by Mono) and Corporate APIs.
 - [liqpay-mcp](https://github.com/serhiizghama/liqpay-mcp) 🏠 - LiqPay (PrivatBank) payments.
+- [privat24-business-mcp-server](https://github.com/narkov/privat24-business-mcp-server) 🏠 - Privat24 for Business (Autoclient API): balances, statements, payment creation, PrivatBank exchange rates. Needs an API token.
 - [wayforpay-mcp](https://github.com/rmarinsky/wayforpay-mcp) 🏠 - WayForPay: transactions, invoices, refunds, recurring payments.
 - [nbu-mcp-server](https://github.com/narkov/nbu-mcp-server) 🏠 - National Bank of Ukraine API: exchange rates, banking statistics, macro indicators (38 tools).
 - [mcp-nbu-ua](https://github.com/pipeworx-io/mcp-nbu-ua) ☁️ - Keyless NBU public statistics.
@@ -132,6 +136,13 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 
 - [timetable-api-node](https://github.com/vbhjckfd/timetable-api-node) 🏢 ☁️ 🏠 - Real-time Lviv public transport from lad.lviv.ua: stops, routes, live vehicles. Endpoint `https://api.lad.lviv.ua/mcp`.
 
+## Alerts and power outages
+
+- [frontline-compass-mcp](https://github.com/thefrontlinecompass/frontline-compass-mcp) 🏢 🏠 - Frontline Compass: current air raid alert status for every region of Ukraine, plus sourced war news and trackers. No key.
+- [kyiv-alerts](https://github.com/YoYoZ/kyiv-alerts) 🏠 - Self-hosted recorder of Kyiv air raid alert history with a read-only MCP query surface.
+- [power-outage-api](https://github.com/antondziuin/power-outage-api) 🏠 - Self-hosted power outage schedules from DTEK, Yasno and regional operators, with address lookup and a read-only MCP endpoint.
+- [blackout-tracker-mcp](https://github.com/AIckathon-2025-08/blackout-tracker-mcp) 🏠 - DTEK outage schedules and reminders before an outage, Dnipropetrovsk region only.
+
 ## Hosting and developer tools
 
 - [admtools-mcp](https://github.com/hlebtkachenko/admtools-mcp) 🏠 - adm.tools (ukraine.com.ua / hosting.xyz): domains, DNS, email, billing.
@@ -147,12 +158,9 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 
 Services that had no public MCP server on GitHub or in the [official MCP Registry](https://registry.modelcontextprotocol.io) as of December 2026. Built one? Open a pull request. Each has an [issue](https://github.com/eugene-kyrychenko/awesome-mcp-ukraine/issues) for discussion.
 
-- Air raid alerts
-- Power outage schedules (DTEK, Yasno)
 - Ukrzaliznytsia: train schedules and tickets
-- PrivatBank and Privat24
+- PrivatBank and Privat24 for personal customers
 - Diia
-- OLX
 - Work.ua and robota.ua
 - Helsi and Tabletki.ua: doctors and medicines
 

@@ -29,6 +29,7 @@
 - [Освіта](#освіта)
 - [Українська мова і мовлення](#українська-мова-і-мовлення)
 - [Транспорт](#транспорт)
+- [Тривоги і відключення світла](#тривоги-і-відключення-світла)
 - [Хостинг та інструменти розробника](#хостинг-та-інструменти-розробника)
 - [Культура і побут](#культура-і-побут)
 - [Яких серверів бракує](#яких-серверів-бракує)
@@ -46,6 +47,8 @@
 - [silpo-mcp](https://github.com/imunproductive/silpo-mcp) 🏠 - Сервер спільноти для silpo.ua, з'явився раніше за офіційний.
 - [rozetka-mcp](https://github.com/joshua-light/rozetka-mcp) 🏠 - Пошук у каталозі Rozetka, лише читання.
 - [autoria-mcp](https://github.com/yevhen-kalyna/autoria-mcp) 🏠 - Маркетплейс вживаних авто AUTO.RIA: пошук, перегляд оголошень, середні ціни. Потрібен API-ключ.
+- [olx-mcp (l-margiela)](https://github.com/l-margiela/olx-mcp) 🏠 - Пошук оголошень OLX і деталі оголошення з даними продавця, для olx.ua та ще чотирьох країн OLX.
+- [OLX-MCP (Harsh-2002)](https://github.com/Harsh-2002/OLX-MCP) 🏠 - Пошук на OLX, деталі та фото оголошень для України та ще восьми країн, у вигляді Docker-образу. Без акаунта і ключа.
 
 ## Банки, платежі та фінанси
 
@@ -53,6 +56,7 @@
 - [monobank-mcp](https://github.com/serhiizghama/monobank-mcp) 🏠 - Open API monobank разом із вебхуками та корпоративним API.
 - [monobank-mcp-server (narkov)](https://github.com/narkov/monobank-mcp-server) 🏠 - 46 інструментів для персонального, еквайрингового (Plata by Mono) і корпоративного API.
 - [liqpay-mcp](https://github.com/serhiizghama/liqpay-mcp) 🏠 - Платежі LiqPay (ПриватБанк).
+- [privat24-business-mcp-server](https://github.com/narkov/privat24-business-mcp-server) 🏠 - Приват24 для бізнесу (API Автоклієнт): залишки, виписки, створення платежів, курси ПриватБанку. Потрібен API-токен.
 - [wayforpay-mcp](https://github.com/rmarinsky/wayforpay-mcp) 🏠 - WayForPay: транзакції, рахунки, повернення, регулярні платежі.
 - [nbu-mcp-server](https://github.com/narkov/nbu-mcp-server) 🏠 - API Національного банку: курси валют, банківська статистика, макропоказники (38 інструментів).
 - [mcp-nbu-ua](https://github.com/pipeworx-io/mcp-nbu-ua) ☁️ - Публічна статистика НБУ без ключа.
@@ -132,6 +136,13 @@
 
 - [timetable-api-node](https://github.com/vbhjckfd/timetable-api-node) 🏢 ☁️ 🏠 - Громадський транспорт Львова в реальному часі від lad.lviv.ua: зупинки, маршрути, рух транспорту. Адреса `https://api.lad.lviv.ua/mcp`.
 
+## Тривоги і відключення світла
+
+- [frontline-compass-mcp](https://github.com/thefrontlinecompass/frontline-compass-mcp) 🏢 🏠 - Frontline Compass: поточний стан повітряних тривог у кожній області України, а також новини про війну з джерелами і трекери. Без ключа.
+- [kyiv-alerts](https://github.com/YoYoZ/kyiv-alerts) 🏠 - Запис історії повітряних тривог у Києві на власному сервері, з MCP-інтерфейсом лише для читання.
+- [power-outage-api](https://github.com/antondziuin/power-outage-api) 🏠 - Графіки відключень світла від ДТЕК, Yasno та обленерго на власному сервері, з пошуком за адресою і MCP-ендпоінтом лише для читання.
+- [blackout-tracker-mcp](https://github.com/AIckathon-2025-08/blackout-tracker-mcp) 🏠 - Графіки відключень ДТЕК і нагадування перед відключенням, лише Дніпропетровська область.
+
 ## Хостинг та інструменти розробника
 
 - [admtools-mcp](https://github.com/hlebtkachenko/admtools-mcp) 🏠 - adm.tools (ukraine.com.ua / hosting.xyz): домени, DNS, пошта, білінг.
@@ -147,12 +158,9 @@
 
 Сервіси, для яких станом на грудень 2026 року не було публічного MCP-сервера ні на GitHub, ні в [офіційному реєстрі MCP](https://registry.modelcontextprotocol.io). Написали такий? Відкривайте pull request. Для кожного є [issue](https://github.com/eugene-kyrychenko/awesome-mcp-ukraine/issues) для обговорення.
 
-- Повітряні тривоги
-- Графіки відключень світла (ДТЕК, Yasno)
 - Укрзалізниця: розклад і квитки
-- ПриватБанк і Приват24
+- ПриватБанк і Приват24 для фізичних осіб
 - Дія
-- OLX
 - Work.ua і robota.ua
 - Helsi і Tabletki.ua: лікарі та ліки
 
