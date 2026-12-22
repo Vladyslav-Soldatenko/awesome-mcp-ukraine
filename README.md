@@ -102,7 +102,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 
 - [lex](https://github.com/tggo/lex) 🏠 - Ukrainian legislation as a knowledge graph (RDF/ELI, SPARQL, full-text search).
 - [Mitralex](https://www.mitralex.com/uk/mcp/) 🏢 ☁️ - Legislation by date, court decisions, Supreme Court positions, tax rulings (OAuth). Endpoint `https://mcp.mitralex.com/mcp`.
-- [Motyv](https://motyv.ai/en/mcp/) 🏢 ☁️ - Supreme Court and appellate positions with verbatim quotes, court decisions, legislation, judges and company registers (OAuth). Endpoint `https://mcp.motyv.ai/mcp`.
+- [Motyv](https://motyv.ai/en/mcp/) 🏢 ☁️ - Supreme Court and appellate positions with verbatim quotes, court decisions of all instances, legislation by date, ECHR case law, hearings and judge profiles (OAuth). Endpoint `https://mcp.motyv.ai/mcp`.
 - [yurko](https://github.com/prodelt/yurko) 🏠 - Ukrainian and EU law, ECHR and CJEU case law; checks every quote against the official text.
 - [mcp-ukrainian-law](https://github.com/Merit-Legal/mcp-ukrainian-law) 🏢 ☁️ - Merit: legislation as of any date, Supreme Court practice, company, tax and professional registers. Endpoint `https://law.merit.legal/mcp`.
 - [ua-case-assistant](https://github.com/nycruslan/ua-case-assistant) 🏠 - Claude skills plus an MCP server over data.rada and Supreme Court sources.
@@ -111,6 +111,7 @@ Disclosure: this list is maintained by the author of [zapit](#jobs-and-career), 
 ## Companies and insurance
 
 - [finzvitnist-mcp](https://github.com/tikhonovd1981/finzvitnist-mcp) 🏢 ☁️ - Financial statements, owners and due diligence for 500,000+ Ukrainian companies. Endpoint `https://finzvitnist.com.ua/mcp`.
+- [Motyv](https://motyv.ai/en/mcp/) 🏢 ☁️ - Counterparty checks: company register, owners and links, debts, bankruptcy, sanctions, public contracts and court cases (OAuth). Endpoint `https://mcp.motyv.ai/mcp`.
 - [TEHET](https://tehet.com.ua/en/mcp) 🏢 ☁️ - Indicative car insurance (OSCPV, Green Card) and fuel prices, no sign-in. Endpoint `https://mcp.tehet.com.ua/mcp`.
 
 ## Education
