@@ -102,6 +102,7 @@
 
 - [lex](https://github.com/tggo/lex) 🏠 - Українське законодавство як граф знань (RDF/ELI, SPARQL, повнотекстовий пошук).
 - [Mitralex](https://www.mitralex.com/uk/mcp/) 🏢 ☁️ - Законодавство на дату, судові рішення, позиції Верховного Суду, податкові консультації (OAuth). Адреса `https://mcp.mitralex.com/mcp`.
+- [Motyv](https://motyv.ai/mcp-dlya-yurystiv/) 🏢 ☁️ - Позиції Верховного Суду й апеляції з дослівними цитатами, судові рішення, законодавство, судді та реєстри компаній (OAuth). Адреса `https://mcp.motyv.ai/mcp`.
 - [yurko](https://github.com/prodelt/yurko) 🏠 - Право України та ЄС, практика ЄСПЛ і Суду ЄС; кожну цитату звіряє з офіційним текстом.
 - [mcp-ukrainian-law](https://github.com/Merit-Legal/mcp-ukrainian-law) 🏢 ☁️ - Merit: законодавство на будь-яку дату, практика Верховного Суду, реєстри компаній, податкові та професійні реєстри. Адреса `https://law.merit.legal/mcp`.
 - [ua-case-assistant](https://github.com/nycruslan/ua-case-assistant) 🏠 - Навички для Claude та MCP-сервер над data.rada і джерелами Верховного Суду.
