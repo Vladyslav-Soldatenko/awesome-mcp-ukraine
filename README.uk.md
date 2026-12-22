@@ -102,7 +102,7 @@
 
 - [lex](https://github.com/tggo/lex) 🏠 - Українське законодавство як граф знань (RDF/ELI, SPARQL, повнотекстовий пошук).
 - [Mitralex](https://www.mitralex.com/uk/mcp/) 🏢 ☁️ - Законодавство на дату, судові рішення, позиції Верховного Суду, податкові консультації (OAuth). Адреса `https://mcp.mitralex.com/mcp`.
-- [Motyv](https://motyv.ai/mcp-dlya-yurystiv/) 🏢 ☁️ - Позиції Верховного Суду й апеляції з дослівними цитатами, судові рішення, законодавство, судді та реєстри компаній (OAuth). Адреса `https://mcp.motyv.ai/mcp`.
+- [Motyv](https://motyv.ai/mcp-dlya-yurystiv/) 🏢 ☁️ - Позиції Верховного Суду й апеляції з дослівними цитатами, судові рішення всіх інстанцій, законодавство на дату, практика ЄСПЛ, засідання та профілі суддів (OAuth). Адреса `https://mcp.motyv.ai/mcp`.
 - [yurko](https://github.com/prodelt/yurko) 🏠 - Право України та ЄС, практика ЄСПЛ і Суду ЄС; кожну цитату звіряє з офіційним текстом.
 - [mcp-ukrainian-law](https://github.com/Merit-Legal/mcp-ukrainian-law) 🏢 ☁️ - Merit: законодавство на будь-яку дату, практика Верховного Суду, реєстри компаній, податкові та професійні реєстри. Адреса `https://law.merit.legal/mcp`.
 - [ua-case-assistant](https://github.com/nycruslan/ua-case-assistant) 🏠 - Навички для Claude та MCP-сервер над data.rada і джерелами Верховного Суду.
@@ -111,6 +111,7 @@
 ## Компанії та страхування
 
 - [finzvitnist-mcp](https://github.com/tikhonovd1981/finzvitnist-mcp) 🏢 ☁️ - Фінансова звітність, власники та перевірка понад 500 000 українських компаній. Адреса `https://finzvitnist.com.ua/mcp`.
+- [Motyv](https://motyv.ai/mcp-dlya-yurystiv/) 🏢 ☁️ - Перевірка контрагентів: ЄДР, власники та звʼязки, борги, банкрутство, санкції, держзакупівлі й судові справи (OAuth). Адреса `https://mcp.motyv.ai/mcp`.
 - [TEHET](https://tehet.com.ua/en/mcp) 🏢 ☁️ - Орієнтовні ціни на автоцивілку (ОСЦПВ), Зелену картку та пальне, без входу. Адреса `https://mcp.tehet.com.ua/mcp`.
 
 ## Освіта
